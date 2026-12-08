@@ -51,34 +51,34 @@
   ]},
 { "hdr": "740", "rax": "748", "dbg": true, "cmd": {"22": "01A1"}, "freq": 0.25,
   "signals": [
-    {"id": "HYUNDAI_CRUZ_AWD_CALC_CMD_TQ",    "path": "Engine",       "fmt": {"bix": 40,  "len": 16, "max": 4095.875,  "min": -4096,                    "div": 8,      "sign": true, "unit": "newtonMeters" }, "name": "4WD calculated, commanded torque"},
-    {"id": "HYUNDAI_COMPUTED_COMMAND_TQ",     "path": "Engine",       "fmt": {"bix": 40,  "len": 16, "max": 8191,                                       "div": 8,                    "unit": "newtonMeters" }, "name": "Computed command torque"},
-    {"id": "HYUNDAI_CRUZ_AWD_PMP_PWM_DUTY",   "path": "Engine",       "fmt": {"bix": 56,  "len": 16, "max": 100,       "min": -3276.8,                  "div": 10,     "sign": true, "unit": "percent"      }, "name": "4WD pump PWM duty"},
-    {"id": "HYUNDAI_MOTOR_PWM_DUTY",          "path": "Engine",       "fmt": {"bix": 56,  "len": 16, "max": 6553,                                       "div": 10,                   "unit": "percent"      }, "name": "Motor PWM duty"},
-    {"id": "HYUNDAI_ENG_CTRL_MODULE_PCB_T",   "path": "Engine",       "fmt": {"bix": 72,  "len": 16, "max": 511,       "min": -511,    "mul": 781,      "div": 50000,  "sign": true, "unit": "celsius"      }, "name": "Coupling module circuit board temperature"},
-    {"id": "HYUNDAI_AWD_CLU_DUTY",            "path": "Engine",       "fmt": {"bix": 72,  "len": 16, "max": 100,       "min": -3276.8,                  "div": 10,     "sign": true, "unit": "percent"      }, "name": "4WD clutch duty"},
-    {"id": "HYUNDAI_CRUZ_AWD_MAX_CLU_STRESS", "path": "Engine",       "fmt": {"bix": 88,  "len": 16, "max": 100,                       "mul": 19.531,   "div": 10000,                "unit": "percent"      }, "name": "4WD max clutch stress"},
-    {"id": "HYUNDAI_MAX_CLU_STRESS",          "path": "Transmission", "fmt": {"bix": 88,  "len": 16, "max": 128,                       "mul": 128,      "div": 65535,                "unit": "percent"      }, "name": "Max clutch stress"},
-    {"id": "HYUNDAI_AWD_CLU_STRESS",          "path": "Engine",       "fmt": {"bix": 104, "len": 16, "max": 63.99,     "min": -63.99,  "mul": 0.001953,                "sign": true, "unit": "percent"      }, "name": "4WD clutch stress"},
-    {"id": "HYUNDAI_CRUZ_AWD_PMP_CURRENT",    "path": "Engine",       "fmt": {"bix": 112, "len": 16, "max": 255,       "min": -256,    "mul": 78.125,   "div": 10000,  "sign": true, "unit": "amps"         }, "name": "4WD pump current"},
-    {"id": "HYUNDAI_MOTOR_CURRENT",           "path": "Engine",       "fmt": {"bix": 112, "len": 16, "max": 255,       "min": -255,    "mul": 781,      "div": 100000, "sign": true, "unit": "amps"         }, "name": "Motor current"},
-    {"id": "HYUNDAI_CRUZ_AWD_CLU_ACT_TQ",     "path": "Engine",       "fmt": {"bix": 128, "len": 16, "max": 4095.875,  "min": -4096,                    "div": 8,      "sign": true, "unit": "newtonMeters" }, "name": "4WD clutch, actual torque"},
-    {"id": "HYUNDAI_ACT_CLU_TQ",              "path": "Transmission", "fmt": {"bix": 128, "len": 16, "max": 4095,      "min": -4096,                    "div": 8,      "sign": true, "unit": "newtonMeters" }, "name": "Actual clutch torque"},
-    {"id": "HYUNDAI_CRUZ_AWD_CLU_ACT_P",      "path": "Engine",       "fmt": {"bix": 144, "len": 16, "max": 63.99,     "min": -63.99,  "mul": 19.53,    "div": 10000,  "sign": true, "unit": "bars"         }, "name": "4WD clutch, actual pressure"},
-    {"id": "HYUNDAI_ACT_CLU_P",               "path": "Transmission", "fmt": {"bix": 144, "len": 16, "max": 63.89,     "min": -63.89,  "mul": 39,       "div": 20000,  "sign": true, "unit": "bars"         }, "name": "Actual clutch pressure"},
-    {"id": "HYUNDAI_AWD_STEER_WHL_ANG",       "path": "Tires",        "fmt": {"bix": 184, "len": 16, "max": 4095.875,  "min": -4096,                    "div": 8,      "sign": true, "unit": "degrees"      }, "name": "4WD steering wheel angle"},
-    {"id": "HYUNDAI_AWD_CLU_TQ",              "path": "Engine",       "fmt": {"bix": 200, "len": 16, "max": 2047.9375, "min": -2048,                    "div": 16,     "sign": true, "unit": "newtonMeters" }, "name": "4WD clutch torque"},
-    {"id": "HYUNDAI_AWD_CLU_P",               "path": "Engine",       "fmt": {"bix": 216, "len": 16, "max": 63.99,     "min": -63.99,  "mul": 0.001953,                "sign": true, "unit": "bars"         }, "name": "4WD clutch pressure"}
+    {"id": "HYUNDAI_AWD_CALC_CMD_TQ",       "path": "Engine",       "fmt": {"bix": 40,  "len": 16, "max": 4095.875,  "min": -4096,                    "div": 8,      "sign": true, "unit": "newtonMeters" }, "name": "4WD calculated, commanded torque"},
+    {"id": "HYUNDAI_COMPUTED_COMMAND_TQ",   "path": "Engine",       "fmt": {"bix": 40,  "len": 16, "max": 8191,                                       "div": 8,                    "unit": "newtonMeters" }, "name": "Computed command torque"},
+    {"id": "HYUNDAI_AWD_PMP_PWM_DUTY",      "path": "Engine",       "fmt": {"bix": 56,  "len": 16, "max": 100,       "min": -3276.8,                  "div": 10,     "sign": true, "unit": "percent"      }, "name": "4WD pump PWM duty"},
+    {"id": "HYUNDAI_MOTOR_PWM_DUTY",        "path": "Engine",       "fmt": {"bix": 56,  "len": 16, "max": 6553,                                       "div": 10,                   "unit": "percent"      }, "name": "Motor PWM duty"},
+    {"id": "HYUNDAI_ENG_CTRL_MODULE_PCB_T", "path": "Engine",       "fmt": {"bix": 72,  "len": 16, "max": 511,       "min": -511,    "mul": 781,      "div": 50000,  "sign": true, "unit": "celsius"      }, "name": "Coupling module circuit board temperature"},
+    {"id": "HYUNDAI_AWD_CLU_DUTY",          "path": "Engine",       "fmt": {"bix": 72,  "len": 16, "max": 100,       "min": -3276.8,                  "div": 10,     "sign": true, "unit": "percent"      }, "name": "4WD clutch duty"},
+    {"id": "HYUNDAI_AWD_MAX_CLU_STRESS",    "path": "Engine",       "fmt": {"bix": 88,  "len": 16, "max": 100,                       "mul": 19.531,   "div": 10000,                "unit": "percent"      }, "name": "4WD max clutch stress"},
+    {"id": "HYUNDAI_MAX_CLU_STRESS",        "path": "Transmission", "fmt": {"bix": 88,  "len": 16, "max": 128,                       "mul": 128,      "div": 65535,                "unit": "percent"      }, "name": "Max clutch stress"},
+    {"id": "HYUNDAI_AWD_CLU_STRESS",        "path": "Engine",       "fmt": {"bix": 104, "len": 16, "max": 63.99,     "min": -63.99,  "mul": 0.001953,                "sign": true, "unit": "percent"      }, "name": "4WD clutch stress"},
+    {"id": "HYUNDAI_AWD_PMP_CURRENT",       "path": "Engine",       "fmt": {"bix": 112, "len": 16, "max": 255,       "min": -256,    "mul": 78.125,   "div": 10000,  "sign": true, "unit": "amps"         }, "name": "4WD pump current"},
+    {"id": "HYUNDAI_MOTOR_CURRENT",         "path": "Engine",       "fmt": {"bix": 112, "len": 16, "max": 255,       "min": -255,    "mul": 781,      "div": 100000, "sign": true, "unit": "amps"         }, "name": "Motor current"},
+    {"id": "HYUNDAI_AWD_CLU_ACT_TQ",        "path": "Engine",       "fmt": {"bix": 128, "len": 16, "max": 4095.875,  "min": -4096,                    "div": 8,      "sign": true, "unit": "newtonMeters" }, "name": "4WD clutch, actual torque"},
+    {"id": "HYUNDAI_ACT_CLU_TQ",            "path": "Transmission", "fmt": {"bix": 128, "len": 16, "max": 4095,      "min": -4096,                    "div": 8,      "sign": true, "unit": "newtonMeters" }, "name": "Actual clutch torque"},
+    {"id": "HYUNDAI_AWD_CLU_ACT_P",         "path": "Engine",       "fmt": {"bix": 144, "len": 16, "max": 63.99,     "min": -63.99,  "mul": 19.53,    "div": 10000,  "sign": true, "unit": "bars"         }, "name": "4WD clutch, actual pressure"},
+    {"id": "HYUNDAI_ACT_CLU_P",             "path": "Transmission", "fmt": {"bix": 144, "len": 16, "max": 63.89,     "min": -63.89,  "mul": 39,       "div": 20000,  "sign": true, "unit": "bars"         }, "name": "Actual clutch pressure"},
+    {"id": "HYUNDAI_AWD_STEER_WHL_ANG",     "path": "Tires",        "fmt": {"bix": 184, "len": 16, "max": 4095.875,  "min": -4096,                    "div": 8,      "sign": true, "unit": "degrees"      }, "name": "4WD steering wheel angle"},
+    {"id": "HYUNDAI_AWD_CLU_TQ",            "path": "Engine",       "fmt": {"bix": 200, "len": 16, "max": 2047.9375, "min": -2048,                    "div": 16,     "sign": true, "unit": "newtonMeters" }, "name": "4WD clutch torque"},
+    {"id": "HYUNDAI_AWD_CLU_P",             "path": "Engine",       "fmt": {"bix": 216, "len": 16, "max": 63.99,     "min": -63.99,  "mul": 0.001953,                "sign": true, "unit": "bars"         }, "name": "4WD clutch pressure"}
   ]},
 { "hdr": "740", "rax": "748", "dbg": true, "cmd": {"22": "01A3"}, "freq": 0.25,
   "signals": [
-    {"id": "HYUNDAI_CRUZ_AWD_CALC_CLU_POWER", "path": "Engine",       "fmt": {"bix": 56,  "len": 16, "max": 255,                       "mul": 39.062, "div": 10000,                                       "unit": "kilowattHours" },             "name": "4WD calculated clutch power"},
-    {"id": "HYUNDAI_COMPUTED_CLU_WORK",       "path": "Transmission", "fmt": {"bix": 56,  "len": 16, "max": 256,                       "mul": 256,    "div": 65535,                                       "unit": "kilowattHours" },             "name": "Computed clutch work"},
-    {"id": "HYUNDAI_AWD_FRONT_AXLE_RAT",      "path": "Engine",       "fmt": {"bix": 56,  "len": 16, "max": 0.999,     "min": -1,      "mul": 2,      "div": 65535,           "sign": true,               "unit": "scalar"        },             "name": "4WD front axle ratio"},
-    {"id": "HYUNDAI_CRUZ_AWD_CALC_ENG_POWER", "path": "Engine",       "fmt": {"bix": 72,  "len": 16, "max": 64,                        "mul": 9.766,  "div": 10000,                                       "unit": "kilowattHours" },             "name": "4WD calculated engine power"},
-    {"id": "HYUNDAI_COMPUTED_MOTOR_WORK",     "path": "Engine",       "fmt": {"bix": 72,  "len": 16, "max": 64,                        "mul": 64,     "div": 65535,                                       "unit": "kilowattHours" },             "name": "Computed motor work"},
-    {"id": "HYUNDAI_AWD_RPM",                 "path": "Movement",     "fmt": {"bix": 112, "len": 16, "blsb": true,     "max": 16383.5, "min": -16384,               "div": 2,               "sign": true,                         "unit": "bars" },                                                     "name": "4WD engine RPM"},
-    {"id": "HYUNDAI_AWD_AXLE_SPD_DIFF",       "path": "Movement",     "fmt": {"bix": 144, "len": 16, "max": 2047.9375, "min": -2048,                  "div": 16,              "sign": true,               "unit": "rpm"           },             "name": "4WD delta speed between front and rear axle"}
+    {"id": "HYUNDAI_AWD_CALC_CLU_POWER",  "path": "Engine",       "fmt": {"bix": 56,  "len": 16, "max": 255,                       "mul": 39.062, "div": 10000,                                       "unit": "kilowattHours" },             "name": "4WD calculated clutch power"},
+    {"id": "HYUNDAI_COMPUTED_CLU_WORK",   "path": "Transmission", "fmt": {"bix": 56,  "len": 16, "max": 256,                       "mul": 256,    "div": 65535,                                       "unit": "kilowattHours" },             "name": "Computed clutch work"},
+    {"id": "HYUNDAI_AWD_FRONT_AXLE_RAT",  "path": "Engine",       "fmt": {"bix": 56,  "len": 16, "max": 0.999,     "min": -1,      "mul": 2,      "div": 65535,           "sign": true,               "unit": "scalar"        },             "name": "4WD front axle ratio"},
+    {"id": "HYUNDAI_AWD_CALC_ENG_POWER",  "path": "Engine",       "fmt": {"bix": 72,  "len": 16, "max": 64,                        "mul": 9.766,  "div": 10000,                                       "unit": "kilowattHours" },             "name": "4WD calculated engine power"},
+    {"id": "HYUNDAI_COMPUTED_MOTOR_WORK", "path": "Engine",       "fmt": {"bix": 72,  "len": 16, "max": 64,                        "mul": 64,     "div": 65535,                                       "unit": "kilowattHours" },             "name": "Computed motor work"},
+    {"id": "HYUNDAI_AWD_RPM",             "path": "Movement",     "fmt": {"bix": 112, "len": 16, "blsb": true,     "max": 16383.5, "min": -16384,               "div": 2,               "sign": true,                         "unit": "bars" },                                                     "name": "4WD engine RPM"},
+    {"id": "HYUNDAI_AWD_AXLE_SPD_DIFF",   "path": "Movement",     "fmt": {"bix": 144, "len": 16, "max": 2047.9375, "min": -2048,                  "div": 16,              "sign": true,               "unit": "rpm"           },             "name": "4WD delta speed between front and rear axle"}
   ]},
 { "hdr": "744", "rax": "74C", "fcm1": true, "dbg": true, "cmd": {"22": "E001"}, "freq": 1,
   "signals": [
@@ -494,6 +494,7 @@
     {"id": "HYUNDAI_OXYGEN_SENSOR_11",            "path": "ECU",      "fmt": {"bix": 32,  "len": 8,  "max": 1.1285,  "min": -0.2,      "mul": 0.00521,                 "add": -0.2, "unit": "volts"             },                     "name": "Oxygen sensor 1 bank 1"},
     {"id": "HYUNDAI_OXYGEN_SENSOR_21",            "path": "ECU",      "fmt": {"bix": 48,  "len": 8,  "max": 1.1285,  "min": -0.2,      "mul": 0.00521,                 "add": -0.2, "unit": "volts"             },                     "name": "Oxygen sensor 2 bank 1"},
     {"id": "HYUNDAI_VSS_V2",                      "path": "Movement", "fmt": {"bix": 96,  "len": 8,  "max": 318.75,                    "mul": 1.25,                                 "unit": "kilometersPerHour" },                     "name": "Vehicle speed, v2",           "suggestedMetric": "speed"},
+    {"id": "HYUNDAI_VSS_V2_7E0",                  "path": "Movement", "fmt": {"bix": 96,  "len": 8,  "max": 318.75,                    "mul": 1.25,                                 "unit": "kilometersPerHour" },                     "name": "Vehicle speed, v2"},
     {"id": "HYUNDAI_COMMANDED_EVAPORATIVE_PURGE", "path": "ECU",      "fmt": {"bix": 160, "len": 8,  "max": 99.6093,                   "mul": 0.390625,                             "unit": "percent"           },                     "name": "Commanded evaporative purge"},
     {"id": "HYUNDAI_FUEL_INJECTION_TIMING_1",     "path": "Fuel",     "fmt": {"bix": 176, "len": 16, "blsb": true,   "max": 53686.272,                  "mul": 0.8192,                                          "unit": "milliseconds" },                                     "name": "Fuel injection timing #1"},
     {"id": "HYUNDAI_FUEL_INJECTION_TIMING_2",     "path": "Fuel",     "fmt": {"bix": 192, "len": 16, "blsb": true,   "max": 53686.272,                  "mul": 0.8192,                                          "unit": "milliseconds" },                                     "name": "Fuel injection timing #2"},
@@ -665,9 +666,9 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "1A"}, "freq": 1,
   "signals": [
-    {"id": "HYUNDAI_BAT_CURRENT_BATSENS_7E0",    "path": "Battery", "fmt": {"bix": 32, "len": 16, "blsb": true, "max": 3276,  "min": -3276,            "div": 10,             "sign": true,                   "unit": "amps"  },                                                   "name": "Battery current, battery sensor"},
-    {"id": "HYUNDAI_BAT_V_BATSENS_7E0_V2",       "path": "Battery", "fmt": {"bix": 48, "len": 16, "blsb": true, "max": 71.53,                          "div": 1000, "add": 6,                                 "unit": "volts" },                                                   "name": "Battery voltage, battery sensor"},
-    {"id": "HYUNDAI_BAT_T_BATSENS_7E0",          "path": "Battery", "fmt": {"bix": 64, "len": 8,  "max": 87.5,  "min": -40,                 "div": 2,  "add": -40,                          "unit": "celsius" },              "name": "Battery temperature, battery sensor"},
+    {"id": "HYUNDAI_BAT_CURRENT_BATSENS_7E0_V2", "path": "Battery", "fmt": {"bix": 32, "len": 16, "blsb": true, "max": 3276,  "min": -3276,            "div": 10,             "sign": true,                   "unit": "amps"  },                                                   "name": "Battery current, battery sensor"},
+    {"id": "HYUNDAI_BAT_V_BATSENS_7E0_V3",       "path": "Battery", "fmt": {"bix": 48, "len": 16, "blsb": true, "max": 71.53,                          "div": 1000, "add": 6,                                 "unit": "volts" },                                                   "name": "Battery voltage, battery sensor"},
+    {"id": "HYUNDAI_BAT_T_BATSENS_7E0_V2",       "path": "Battery", "fmt": {"bix": 64, "len": 8,  "max": 87.5,  "min": -40,                 "div": 2,  "add": -40,                          "unit": "celsius" },              "name": "Battery temperature, battery sensor"},
     {"id": "HYUNDAI_BAT_ST_CHG",                 "path": "Battery", "fmt": {"bix": 80, "len": 8,  "max": 255,                                                                               "unit": "percent" },              "name": "Battery state of charge"},
     {"id": "HYUNDAI_BAT_ST_HEALTH_BATSENS_7E0",  "path": "Battery", "fmt": {"bix": 88, "len": 8,  "max": 255,                                                                               "unit": "percent" },              "name": "Battery state of health, battery sensor"},
     {"id": "HYUNDAI_BAT_ST_FUNCTION_BATSENS_V2", "path": "Battery", "fmt": {"bix": 96, "len": 8,  "max": 12.75,                             "div": 20,                                      "unit": "volts"   },              "name": "Battery state of function, battery sensor"}
@@ -727,14 +728,13 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "27"}, "freq": 5,
   "signals": [
-    {"id": "HYUNDAI_BAT_CURRENT_BATSENS_7E0_7E0_27", "path": "Battery", "fmt": {"bix": 48,  "len": 16, "max": 3276,  "min": -3276,            "div": 10,                "sign": true, "unit": "amps"    }, "name": "Battery current, battery sensor"},
-    {"id": "HYUNDAI_BAT_V_BATSENS_7E0_7E0_27",       "path": "Battery", "fmt": {"bix": 64,  "len": 16, "max": 71.53,                          "div": 1000,  "add": 6,                 "unit": "volts"   }, "name": "Battery voltage, battery sensor"},
-    {"id": "HYUNDAI_BAT_V_BATSENS_7E0",              "path": "Battery", "fmt": {"bix": 64,  "len": 16, "max": 71.53,                          "div": 1000,  "add": 6,                 "unit": "volts"   }, "name": "Battery voltage, battery sensor",                       "suggestedMetric": "starterBatteryVoltage"},
-    {"id": "HYUNDAI_BAT_T_BATSENS_7E0_7E0_27",       "path": "Battery", "fmt": {"bix": 80,  "len": 16, "max": 32727, "min": -40,              "div": 2,     "add": -40,               "unit": "celsius" }, "name": "Battery temperature, battery sensor"},
-    {"id": "HYUNDAI_BAT_ST_CHG_BATSENS_7E0_7E0_27",  "path": "Battery", "fmt": {"bix": 96,  "len": 8,  "max": 255,                                                                    "unit": "percent" }, "name": "Battery state of charge, battery sensor"},
-    {"id": "HYUNDAI_BAT_ST_HEALTH_BATSENS",          "path": "Battery", "fmt": {"bix": 104, "len": 8,  "max": 255,                                                                    "unit": "percent" }, "name": "Battery state of health, battery sensor"},
-    {"id": "HYUNDAI_BAT_ST_FUNCTION_BATSENS",        "path": "Battery", "fmt": {"bix": 112, "len": 8,  "max": 12.75,                          "div": 20,                              "unit": "volts"   }, "name": "Battery state of function, battery sensor"},
-    {"id": "HYUNDAI_DES_ALTERNATOR_V",               "path": "Battery", "fmt": {"bix": 160, "len": 16, "max": 100,                 "mul": 20, "div": 13107,                           "unit": "percent" }, "name": "Desired alternator voltage duty cycle, battery sensor"}
+    {"id": "HYUNDAI_BAT_CURRENT_BATSENS_7E0", "path": "Battery", "fmt": {"bix": 48,  "len": 16, "max": 3276,  "min": -3276,            "div": 10,                "sign": true, "unit": "amps"    }, "name": "Battery current, battery sensor"},
+    {"id": "HYUNDAI_BAT_V_BATSENS_7E0",       "path": "Battery", "fmt": {"bix": 64,  "len": 16, "max": 71.53,                          "div": 1000,  "add": 6,                 "unit": "volts"   }, "name": "Battery voltage, battery sensor"},
+    {"id": "HYUNDAI_BAT_T_BATSENS_7E0",       "path": "Battery", "fmt": {"bix": 80,  "len": 16, "max": 32727, "min": -40,              "div": 2,     "add": -40,               "unit": "celsius" }, "name": "Battery temperature, battery sensor"},
+    {"id": "HYUNDAI_BAT_ST_CHG_BATSENS_7E0",  "path": "Battery", "fmt": {"bix": 96,  "len": 8,  "max": 255,                                                                    "unit": "percent" }, "name": "Battery state of charge, battery sensor"},
+    {"id": "HYUNDAI_BAT_ST_HEALTH_BATSENS",   "path": "Battery", "fmt": {"bix": 104, "len": 8,  "max": 255,                                                                    "unit": "percent" }, "name": "Battery state of health, battery sensor"},
+    {"id": "HYUNDAI_BAT_ST_FUNCTION_BATSENS", "path": "Battery", "fmt": {"bix": 112, "len": 8,  "max": 12.75,                          "div": 20,                              "unit": "volts"   }, "name": "Battery state of function, battery sensor"},
+    {"id": "HYUNDAI_DES_ALTERNATOR_V",        "path": "Battery", "fmt": {"bix": 160, "len": 16, "max": 100,                 "mul": 20, "div": 13107,                           "unit": "percent" }, "name": "Desired alternator voltage duty cycle, battery sensor"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "A0"}, "freq": 5,
   "signals": [
@@ -803,25 +803,23 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "E007"}, "freq": 30,
   "signals": [
-    {"id": "HYUNDAI_FLI_INPUT",         "path": "Fuel",   "fmt": {"bix": 112, "len": 16, "blsb": true, "max": 6553,           "div": 10,    "nullmax": 6553, "unit": "liters" }, "name": "Fuel level input",             "suggestedMetric": "fuelTankLevel"},
-    {"id": "HYUNDAI_CRUZ_FLI_INPUT",    "path": "Fuel",   "fmt": {"bix": 112, "len": 16, "blsb": true, "max": 6553,           "div": 10,                     "unit": "liters" }, "name": "Fuel level input",             "suggestedMetric": "fuelTankLevel"},
-    {"id": "HYUNDAI_INJ_CORR_FACTOR_1", "path": "Engine", "fmt": {"bix": 208, "len": 16, "blsb": true, "max": 2,    "mul": 2, "div": 65535,                  "unit": "scalar" }, "name": "Injector correction factor 1"},
-    {"id": "HYUNDAI_INJ_CORR_FACTOR_2", "path": "Engine", "fmt": {"bix": 224, "len": 16, "blsb": true, "max": 2,    "mul": 2, "div": 65535,                  "unit": "scalar" }, "name": "Injector correction factor 2"},
-    {"id": "HYUNDAI_INJ_CORR_FACTOR_3", "path": "Engine", "fmt": {"bix": 240, "len": 16, "blsb": true, "max": 2,    "mul": 2, "div": 65535,                  "unit": "scalar" }, "name": "Injector correction factor 3"},
-    {"id": "HYUNDAI_INJ_CORR_FACTOR_4", "path": "Engine", "fmt": {"bix": 256, "len": 16, "blsb": true, "max": 2,    "mul": 2, "div": 65535,                  "unit": "scalar" }, "name": "Injector correction factor 4"}
+    {"id": "HYUNDAI_FLI_INPUT",         "path": "Fuel",   "fmt": {"bix": 112, "len": 16, "blsb": true, "max": 6553,           "div": 10,    "unit": "liters" }, "name": "Fuel level input"},
+    {"id": "HYUNDAI_CRUZ_FLI_INPUT",    "path": "Fuel",   "fmt": {"bix": 112, "len": 16, "blsb": true, "max": 6553,           "div": 10,    "unit": "liters" }, "name": "Fuel level input",             "suggestedMetric": "fuelTankLevel"},
+    {"id": "HYUNDAI_INJ_CORR_FACTOR_1", "path": "Engine", "fmt": {"bix": 208, "len": 16, "blsb": true, "max": 2,    "mul": 2, "div": 65535, "unit": "scalar" }, "name": "Injector correction factor 1"},
+    {"id": "HYUNDAI_INJ_CORR_FACTOR_2", "path": "Engine", "fmt": {"bix": 224, "len": 16, "blsb": true, "max": 2,    "mul": 2, "div": 65535, "unit": "scalar" }, "name": "Injector correction factor 2"},
+    {"id": "HYUNDAI_INJ_CORR_FACTOR_3", "path": "Engine", "fmt": {"bix": 240, "len": 16, "blsb": true, "max": 2,    "mul": 2, "div": 65535, "unit": "scalar" }, "name": "Injector correction factor 3"},
+    {"id": "HYUNDAI_INJ_CORR_FACTOR_4", "path": "Engine", "fmt": {"bix": 256, "len": 16, "blsb": true, "max": 2,    "mul": 2, "div": 65535, "unit": "scalar" }, "name": "Injector correction factor 4"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "E009"}, "freq": 30,
   "signals": [
-    {"id": "HYUNDAI_GPF_INLET_T_SENS_RAW_V",      "path": "Battery", "fmt": {"bix": 256, "len": 16, "blsb": true, "max": 319,     "mul": 21333, "div": 4369000,                                   "unit": "volts"      },                                                  "name": "Gasoline particulate filter inlet temperature sensor raw voltage"},
-    {"id": "HYUNDAI_GPF_OUTLET_T_SENS_V",         "path": "Battery", "fmt": {"bix": 272, "len": 16, "blsb": true, "max": 319,     "mul": 21333, "div": 4369000,                                   "unit": "volts"      },                                                  "name": "Gasoline particulate filter outlet temperature sensor raw voltage"},
-    {"id": "HYUNDAI_EXH_GAS_T_BEFORE_GPF_1",      "path": "Engine",  "fmt": {"bix": 288, "len": 16, "blsb": true, "max": 6291,    "mul": 12,    "div": 125,     "nullmax": 6291,                  "unit": "celsius"    },                                                  "name": "Exhaust gas temperature before gasoline particulate filter sensor 1"},
-    {"id": "HYUNDAI_CRUZ_EXH_GAS_T_BEFORE_GPF_1", "path": "Engine",  "fmt": {"bix": 288, "len": 16, "blsb": true, "max": 6291,    "mul": 12,    "div": 125,                                       "unit": "celsius"    },                                                  "name": "Exhaust gas temperature before gasoline particulate filter sensor 1"},
-    {"id": "HYUNDAI_EXH_GAS_T_BEFORE_GPF_2",      "path": "Engine",  "fmt": {"bix": 304, "len": 16, "blsb": true, "max": 6291,    "mul": 12,    "div": 125,     "nullmax": 6291,                  "unit": "celsius"    },                                                  "name": "Exhaust gas temperature before gasoline particulate filter sensor 2"},
-    {"id": "HYUNDAI_CRUZ_EXH_GAS_T_BEFORE_GPF_2", "path": "Engine",  "fmt": {"bix": 304, "len": 16, "blsb": true, "max": 6291,    "mul": 12,    "div": 125,                                       "unit": "celsius"    },                                                  "name": "Exhaust gas temperature before gasoline particulate filter sensor 2"},
-    {"id": "HYUNDAI_GPF_CHG_ST",                  "path": "Battery", "fmt": {"bix": 320, "len": 8,  "max": 255,                                                                  "unit": "scalar" },                   "name": "Gasoline particulate filter charge state"},
-    {"id": "HYUNDAI_ODO_LAST_GPF_REGEN",          "path": "Trips",   "fmt": {"bix": 328, "len": 32, "blsb": true, "max": 4294967,               "div": 1000,                                      "unit": "kilometers" },                                                  "name": "Odometer at last gasoline particulate filter regeneration"},
-    {"id": "HYUNDAI_DIST_SINCE_GPF_REGEN",        "path": "Trips",   "fmt": {"bix": 360, "len": 32, "blsb": true, "max": 4294967,               "div": 1000,                                      "unit": "kilometers" },                                                  "name": "Distance since last gasoline particulate filter regeneration"},
-    {"id": "HYUNDAI_COVERAGE_DRIVEN",             "path": "Engine",  "fmt": {"bix": 392, "len": 32, "blsb": true, "max": 4294967,               "div": 1000,                                      "unit": "kilometers" },                                                  "name": "Coverage driven length"}
+    {"id": "HYUNDAI_GPF_INLET_T_SENS_RAW_V", "path": "Battery", "fmt": {"bix": 256, "len": 16, "blsb": true, "max": 319,     "mul": 21333, "div": 4369000,                  "unit": "volts"      },                                                  "name": "Gasoline particulate filter inlet temperature sensor raw voltage"},
+    {"id": "HYUNDAI_GPF_OUTLET_T_SENS_V",    "path": "Battery", "fmt": {"bix": 272, "len": 16, "blsb": true, "max": 319,     "mul": 21333, "div": 4369000,                  "unit": "volts"      },                                                  "name": "Gasoline particulate filter outlet temperature sensor raw voltage"},
+    {"id": "HYUNDAI_EXH_GAS_T_BEFORE_GPF_1", "path": "Engine",  "fmt": {"bix": 288, "len": 16, "blsb": true, "max": 6291,    "mul": 12,    "div": 125,                      "unit": "celsius"    },                                                  "name": "Exhaust gas temperature before gasoline particulate filter sensor 1"},
+    {"id": "HYUNDAI_EXH_GAS_T_BEFORE_GPF_2", "path": "Engine",  "fmt": {"bix": 304, "len": 16, "blsb": true, "max": 6291,    "mul": 12,    "div": 125,                      "unit": "celsius"    },                                                  "name": "Exhaust gas temperature before gasoline particulate filter sensor 2"},
+    {"id": "HYUNDAI_GPF_CHG_ST",             "path": "Battery", "fmt": {"bix": 320, "len": 8,  "max": 255,                                                 "unit": "scalar" },                   "name": "Gasoline particulate filter charge state"},
+    {"id": "HYUNDAI_ODO_LAST_GPF_REGEN",     "path": "Trips",   "fmt": {"bix": 328, "len": 32, "blsb": true, "max": 4294967,               "div": 1000,                     "unit": "kilometers" },                                                  "name": "Odometer at last gasoline particulate filter regeneration"},
+    {"id": "HYUNDAI_DIST_SINCE_GPF_REGEN",   "path": "Trips",   "fmt": {"bix": 360, "len": 32, "blsb": true, "max": 4294967,               "div": 1000,                     "unit": "kilometers" },                                                  "name": "Distance since last gasoline particulate filter regeneration"},
+    {"id": "HYUNDAI_COVERAGE_DRIVEN",        "path": "Engine",  "fmt": {"bix": 392, "len": 32, "blsb": true, "max": 4294967,               "div": 1000,                     "unit": "kilometers" },                                                  "name": "Coverage driven length"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "E00A"}, "freq": 1,
   "signals": [
@@ -1049,6 +1047,7 @@
     {"id": "HYUNDAI_GEAR_NEUTRAL_POS",       "path": "Transmission", "fmt": {"bix": 36,  "len": 1,  "max": 1,                                                                                 "unit": "offon"       }, "name": "Gear in neutral position"},
     {"id": "HYUNDAI_BAT_CURRENT_BATSENS",    "path": "Battery",      "fmt": {"bix": 48,  "len": 8,  "max": 25.5,                                    "div": 10,                                "unit": "amps"        }, "name": "Battery current, battery sensor"},
     {"id": "HYUNDAI_BAT_V_BATSENS",          "path": "Battery",      "fmt": {"bix": 56,  "len": 8,  "max": 18.75,                     "mul": 12.75, "div": 255,   "add": 6,                   "unit": "volts"       }, "name": "Battery voltage, battery sensor",                            "suggestedMetric": "starterBatteryVoltage"},
+    {"id": "HYUNDAI_BAT_V_BATSENS_7E0_V2",   "path": "Battery",      "fmt": {"bix": 56,  "len": 8,  "max": 18.75,                     "mul": 12.75, "div": 255,   "add": 6,                   "unit": "volts"       }, "name": "Battery voltage, battery sensor"},
     {"id": "HYUNDAI_BAT_T_BATSENS",          "path": "Battery",      "fmt": {"bix": 64,  "len": 8,  "max": 87.5,      "min": -40,                   "div": 2,     "add": -40,                 "unit": "celsius"     }, "name": "Battery temperature, battery sensor"},
     {"id": "HYUNDAI_BAT_ST_CHG_BATSENS",     "path": "Battery",      "fmt": {"bix": 72,  "len": 8,  "max": 100,                                                                               "unit": "percent"     }, "name": "Battery state of charge, battery sensor"},
     {"id": "HYUNDAI_BAT_ST_HEALTH",          "path": "Battery",      "fmt": {"bix": 80,  "len": 8,  "max": 100,                                                                               "unit": "percent"     }, "name": "Battery state of health, battery sensor"},
@@ -1181,14 +1180,15 @@
     {"id": "HYUNDAI_BRAKE_LAMP_STATUS", "path": "Control",      "fmt": {"bix": 55,  "len": 1,  "max": 1,                                                                                       "unit": "offon"             },                     "name": "Brake lamp status"},
     {"id": "HYUNDAI_ACCEL_PEDAL_DEPTH", "path": "Control",      "fmt": {"bix": 96,  "len": 8,  "max": 127.5,                               "div": 2,                                           "unit": "percent"           },                     "name": "Accelerator pedal depth"},
     {"id": "HYUNDAI_APP",               "path": "Control",      "fmt": {"bix": 96,  "len": 8,  "max": 100,                                 "div": 2,                                           "unit": "percent"           },                     "name": "Accelerator pedal position"},
-    {"id": "HYUNDAI_VSS_V2_7E2",        "path": "Movement",     "fmt": {"bix": 104, "len": 16, "blsb": true,  "max": 180,     "min": -180,             "div": 100,               "sign": true,                             "unit": "milesPerHour" },                                    "name": "Vehicle speed",    "suggestedMetric": "speed", "description": "Current vehicle speed"},
-    {"id": "HYUNDAI_VSS_VMCU",          "path": "Movement",     "fmt": {"bix": 104, "len": 16, "max": 327.67, "min": -327.68,              "div": 100,             "sign": true,               "unit": "kilometersPerHour" },                     "name": "Vehicle speed",              "suggestedMetric": "speed"}
+    {"id": "HYUNDAI_VSS_V2_7E2",        "path": "Movement",     "fmt": {"bix": 104, "len": 16, "blsb": true,  "max": 180,     "min": -180,             "div": 100,               "sign": true,                             "unit": "milesPerHour" },                                    "name": "Vehicle speed",    "suggestedMetric": "speed",                                                    "description": "Current vehicle speed"},
+    {"id": "HYUNDAI_VSS_VMCU",          "path": "Movement",     "fmt": {"bix": 104, "len": 16, "max": 327.67, "min": -327.68,              "div": 100,             "sign": true,               "unit": "kilometersPerHour" },                     "name": "Vehicle speed",              "suggestedMetric": "speed"},
+    {"id": "HYUNDAI_VSS_7E2",           "path": "Movement",     "fmt": {"bix": 104, "len": 16, "blsb": true,  "max": 180,     "min": -180,             "div": 100,               "sign": true,                             "unit": "milesPerHour" },                                    "name": "Vehicle speed",    "description": "Current vehicle speed. Layout and readings from the Niro EV."}
   ]},
 { "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"21": "02"}, "freq": 1,
   "signals": [
     {"id": "HYUNDAI_AUX_AMPS_LDC",         "path": "Engine",  "fmt": {"bix": 128, "len": 16, "max": 655,                                  "div": 100,                            "unit": "amps"    },              "name": "AUX amps LDC"},
     {"id": "HYUNDAI_AUX_V_7E2",            "path": "Battery", "fmt": {"bix": 152, "len": 16, "blsb": true, "max": 32.767, "min": -32.768,             "div": 1000, "sign": true,                   "unit": "volts" },                                           "name": "Auxiliary battery voltage, vehicle control unit"},
-    {"id": "HYUNDAI_AUXILIARY_BAT",        "path": "Battery", "fmt": {"bix": 168, "len": 16, "max": 65535,                                                                       "unit": "amps"    },              "name": "Auxiliary battery current"},
+    {"id": "HYUNDAI_AUXILIARY_BAT",        "path": "Battery", "fmt": {"bix": 168, "len": 16, "blsb": true, "max": 32.767, "min": -32.768,             "div": 1000, "sign": true,                   "unit": "amps"  },                                           "name": "Auxiliary battery current"},
     {"id": "HYUNDAI_AUXILIARY_BAT_ST_CHG", "path": "Battery", "fmt": {"bix": 184, "len": 8,  "max": 255,                                                                         "unit": "percent" },              "name": "Auxiliary battery state of charge"}
   ]},
 { "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"22": "E003"}, "freq": 1,
@@ -1240,8 +1240,8 @@
     {"id": "HYUNDAI_DRIVE_MOTOR_TQ",      "path": "Engine",   "fmt": {"bix": 48,  "len": 16, "blsb": true, "max": 3276,  "min": -3276,  "div": 10,  "sign": true, "unit": "newtonMeters" }, "name": "Drive motor torque reference"},
     {"id": "HYUNDAI_DRIVE_MOTOR_TQ_ACT",  "path": "Engine",   "fmt": {"bix": 64,  "len": 16, "blsb": true, "max": 3276,  "min": -3276,  "div": 10,  "sign": true, "unit": "newtonMeters" }, "name": "Drive motor torque, actual"},
     {"id": "HYUNDAI_DRIVE_MOTOR_T",       "path": "Engine",   "fmt": {"bix": 96,  "len": 16, "blsb": true, "max": 327,   "min": -327,   "div": 100, "sign": true, "unit": "celsius"      }, "name": "Drive motor temperature"},
-    {"id": "HYUNDAI_HEAT_SINK_RAW",       "path": "Engine",   "fmt": {"bix": 344, "len": 16, "blsb": true, "max": 65535,                                          "unit": "scalar"       }, "name": "Heat sink temperature sensor count"},
-    {"id": "HYUNDAI_HEAT_SINK_T_7E3",     "path": "Engine",   "fmt": {"bix": 344, "len": 16, "blsb": true, "max": 3276,  "min": -3276,  "div": 10,  "sign": true, "unit": "celsius"      }, "name": "Heat sink temperature"}
+    {"id": "HYUNDAI_HEAT_SINK_T_7E3",     "path": "Engine",   "fmt": {"bix": 344, "len": 16, "blsb": true, "max": 3276,  "min": -3276,  "div": 10,  "sign": true, "unit": "celsius"      }, "name": "Heat sink temperature"},
+    {"id": "HYUNDAI_HEAT_SINK_RAW",       "path": "Engine",   "fmt": {"bix": 344, "len": 16, "blsb": true, "max": 65535,                                          "unit": "scalar"       }, "name": "Heat sink temperature sensor count"}
   ]},
 { "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"22": "E003"}, "freq": 5,
   "signals": [
@@ -1962,7 +1962,7 @@
   ]},
 { "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "0201"}, "freq": 1,
   "signals": [
-    {"id": "HYUNDAI_48_BAT_ST_CHG", "path": "Battery", "fmt": {"bix": 152, "len": 16, "blsb": true, "max": 6553, "div": 10, "unit": "percent" }, "name": "48 battery state of charge"}
+    {"id": "HYUNDAI_48_BAT_ST_CHG", "path": "Battery", "fmt": {"bix": 144, "len": 16, "blsb": true, "max": 6553, "div": 10, "unit": "percent" }, "name": "48V battery state of charge"}
   ]},
 { "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "0203"}, "freq": 1,
   "signals": [
@@ -2000,16 +2000,16 @@
     {"id": "HYUNDAI_48V_BAT_CURRENT_7E4",       "path": "Battery", "fmt": {"bix": 80,  "len": 16, "max": 3276,  "min": -3276,               "div": 10,       "sign": true, "unit": "amps"       }, "name": "48V battery current"},
     {"id": "HYUNDAI_BAT_T_1",                   "path": "Battery", "fmt": {"bix": 96,  "len": 16, "max": 3276,  "min": -3276,               "div": 10,       "sign": true, "unit": "celsius"    }, "name": "Battery temperature 1"},
     {"id": "HYUNDAI_BAT_T_2",                   "path": "Battery", "fmt": {"bix": 112, "len": 16, "max": 3276,  "min": -3276,               "div": 10,       "sign": true, "unit": "celsius"    }, "name": "Battery temperature 2"},
-    {"id": "HYUNDAI_MIN_48V_BAT_V",             "path": "Battery", "fmt": {"bix": 128, "len": 16, "max": 65535,                                                            "unit": "millivolts" }, "name": "Minimum 48V battery voltage"},
-    {"id": "HYUNDAI_MAX_48V_BAT_V",             "path": "Battery", "fmt": {"bix": 144, "len": 16, "max": 65535,                                                            "unit": "millivolts" }, "name": "Maximum 48V battery voltage"},
+    {"id": "HYUNDAI_48V_CELL_V_MIN",            "path": "Battery", "fmt": {"bix": 128, "len": 16, "max": 65535,                                                            "unit": "millivolts" }, "name": "Minimum 48V battery cell voltage"},
+    {"id": "HYUNDAI_48V_CELL_V_MAX",            "path": "Battery", "fmt": {"bix": 144, "len": 16, "max": 65535,                                                            "unit": "millivolts" }, "name": "Maximum 48V battery cell voltage"},
     {"id": "HYUNDAI_CURRENT_SENS_NARROW_RANGE", "path": "Battery", "fmt": {"bix": 304, "len": 16, "max": 79.95,               "mul": 26651, "div": 21845000,               "unit": "volts"      }, "name": "Current sensor narrow range, volts"},
-    {"id": "HYUNDAI_CURRENT_SENS_WIDE_RANGE",   "path": "Battery", "fmt": {"bix": 320, "len": 16, "max": 79.95,               "mul": 26651, "div": 21845000,               "unit": "amps"       }, "name": "Current sensor wide range, volts"}
+    {"id": "HYUNDAI_CURRENT_SENS_WIDE_RANGE",   "path": "Battery", "fmt": {"bix": 320, "len": 16, "max": 79.95,               "mul": 26651, "div": 21845000,               "unit": "volts"      }, "name": "Current sensor wide range, volts"}
   ]},
 { "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "0205"}, "freq": 5,
   "signals": [
-    {"id": "HYUNDAI_48_BAT_ST_CHG_2", "path": "Battery", "fmt": {"bix": 40,  "len": 16, "max": 6553,                 "div": 10,               "unit": "percent"    }, "name": "48 battery state of charge 2"},
-    {"id": "HYUNDAI_48V_BAT_CHG_LIM", "path": "Battery", "fmt": {"bix": 216, "len": 16, "max": 32767, "min": -32768,            "sign": true, "unit": "amps"       }, "name": "48V battery charge limit"},
-    {"id": "HYUNDAI_48V_BAT_V",       "path": "Battery", "fmt": {"bix": 328, "len": 16, "max": 65535,                                         "unit": "millivolts" }, "name": "48V battery voltage"}
+    {"id": "HYUNDAI_48_BAT_ST_CHG_2", "path": "Battery", "fmt": {"bix": 40,  "len": 16, "max": 6553,                  "div": 10,                "unit": "percent" }, "name": "48V battery state of charge 2"},
+    {"id": "HYUNDAI_48V_BAT_CHG_LIM", "path": "Battery", "fmt": {"bix": 216, "len": 16, "max": 32767,  "min": -32768,             "sign": true, "unit": "amps"    }, "name": "48V battery charge limit"},
+    {"id": "HYUNDAI_48V_BAT_V",       "path": "Battery", "fmt": {"bix": 328, "len": 16, "max": 655.35,                "div": 100,               "unit": "volts"   }, "name": "48V battery voltage"}
   ]},
 { "hdr": "7E5", "dbg": true, "cmd": {"21": "C0"}, "freq": 0.25,
   "signals": [
@@ -2032,11 +2032,11 @@
   ]},
 { "hdr": "7E5", "rax": "7ED", "dbg": true, "cmd": {"21": "01"}, "freq": 1,
   "signals": [
-    {"id": "HYUNDAI_ON_BOARD_CHARGER_V",         "path": "Battery", "fmt": {"bix": 72,  "len": 8, "max": 652,              "mul": 64, "div": 25,              "unit": "volts"   }, "name": "On-board charger charger AC input voltage, RMS"},
-    {"id": "HYUNDAI_ON_BOARD_CHARGER_T",         "path": "Battery", "fmt": {"bix": 104, "len": 8, "max": 155, "min": -100,                       "add": -100, "unit": "celsius" }, "name": "On-board charger charger temperature a"},
-    {"id": "HYUNDAI_ON_BOARD_CHARGER",           "path": "Battery", "fmt": {"bix": 200, "len": 8, "max": 652,              "mul": 64, "div": 25,              "unit": "amps"    }, "name": "On-board charger charger AC input current, RMS"},
-    {"id": "HYUNDAI_ON_BOARD_CHARGER_CHARGER_V", "path": "Battery", "fmt": {"bix": 304, "len": 8, "max": 552, "min": -100, "mul": 64, "div": 25, "add": -100, "unit": "volts"   }, "name": "On-board charger charger AC input voltage, instant"},
-    {"id": "HYUNDAI_ON_BOARD_CHARGER_T_B",       "path": "Battery", "fmt": {"bix": 336, "len": 8, "max": 155, "min": -100,                       "add": -100, "unit": "celsius" }, "name": "On-board charger charger temperature b"}
+    {"id": "HYUNDAI_CHARGER_AC_INPUT_V",         "path": "Battery", "fmt": {"bix": 72,  "len": 8, "max": 652,              "mul": 64, "div": 25,              "unit": "volts"   }, "name": "Charger AC input voltage, RMS"},
+    {"id": "HYUNDAI_CHARGER_T",                  "path": "Battery", "fmt": {"bix": 104, "len": 8, "max": 155, "min": -100,                       "add": -100, "unit": "celsius" }, "name": "Charger temperature a"},
+    {"id": "HYUNDAI_CHARGER_AC_INPUT",           "path": "Battery", "fmt": {"bix": 200, "len": 8, "max": 652,              "mul": 64, "div": 25,              "unit": "amps"    }, "name": "Charger AC input current, RMS"},
+    {"id": "HYUNDAI_CHARGER_AC_INPUT_V_INSTANT", "path": "Battery", "fmt": {"bix": 304, "len": 8, "max": 552, "min": -100, "mul": 64, "div": 25, "add": -100, "unit": "volts"   }, "name": "Charger AC input voltage, instant"},
+    {"id": "HYUNDAI_CHARGER_T_B",                "path": "Battery", "fmt": {"bix": 336, "len": 8, "max": 155, "min": -100,                       "add": -100, "unit": "celsius" }, "name": "Charger temperature b"}
   ]},
 { "hdr": "7E5", "rax": "7ED", "dbg": true, "cmd": {"22": "E001"}, "freq": 1,
   "signals": [

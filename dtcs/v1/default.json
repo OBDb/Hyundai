@@ -1,0 +1,24 @@
+{
+  "codes": [
+    {"code": "P1155", "name": "Throttle limp mode valve fault", "group": "throttleControl"},
+    {"code": "P1171", "name": "Throttle stuck open", "group": "throttleControl"},
+    {"code": "P1172", "name": "Throttle motor current unexpected", "group": "throttleControl"},
+    {"code": "P1173", "name": "Throttle not following its target", "group": "throttleControl"},
+    {"code": "P1174", "name": "Throttle valve 1 stuck closed", "group": "throttleControl"},
+    {"code": "P1175", "name": "Throttle valve 2 stuck closed", "group": "throttleControl"},
+    {"code": "P1176", "name": "Throttle motor 1 circuit open or shorted", "group": "throttleControl"},
+    {"code": "P1177", "name": "Throttle motor 2 circuit open or shorted", "group": "throttleControl"},
+    {"code": "P1178", "name": "Throttle motor power circuit open", "group": "throttleControl"},
+    {"code": "P1179", "name": "Throttle position feedback doesn't match", "group": "throttleControl"},
+    {"code": "P1190", "name": "Intake throttle fault", "group": "throttleControl"},
+    {"code": "P1193", "name": "Low engine speed in throttle limp mode", "group": "throttleControl"},
+    {"code": "P1194", "name": "Throttle sensor 2 fault in throttle limp mode", "group": "throttlePedalSensor"},
+    {"code": "P1196", "name": "Throttle stuck in limp mode", "group": "throttleControl"},
+    {"code": "P1701", "name": "Throttle sensor fault", "group": "throttlePedalSensor"},
+    {"code": "P1703", "name": "Throttle sensor circuit open or shorted", "group": "throttlePedalSensor"},
+    {"code": "P1714", "name": "Closed throttle switch fault", "group": "throttlePedalSensor"},
+    {"code": "P1726", "name": "Throttle sensor signal missing", "group": "throttlePedalSensor"},
+    {"code": "P1727", "name": "Throttle sensor signal out of range", "group": "throttlePedalSensor"},
+    {"code": "P1791", "name": "Throttle sensor input circuit fault", "group": "throttlePedalSensor"}
+  ]
+}

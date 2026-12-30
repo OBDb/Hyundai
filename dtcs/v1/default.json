@@ -49,7 +49,19 @@
     {"code": "P1550", "name": "Knock sensor signal processing fault", "group": "knockControl"},
     {"code": "P1560", "name": "Bank 1 knock control communication fault", "group": "knockControl"},
     {"code": "P1566", "name": "Battery sensor circuit fault", "group": "batteryCharging"},
+    {"code": "P1609", "name": "Immobilizer communication fault", "group": "immobilizer"},
     {"code": "P1633", "name": "Battery overcharged", "group": "batteryCharging"},
+    {"code": "P1688", "name": "Immobilizer locked", "group": "immobilizer"},
+    {"code": "P1689", "name": "Key not registered with the immobilizer", "group": "immobilizer"},
+    {"code": "P1690", "name": "Immobilizer control unit fault", "group": "immobilizer"},
+    {"code": "P1691", "name": "Immobilizer antenna fault", "group": "immobilizer"},
+    {"code": "P1692", "name": "Immobilizer light fault", "group": "immobilizer"},
+    {"code": "P1694", "name": "Engine computer signal to immobilizer fault", "group": "immobilizer"},
+    {"code": "P1695", "name": "Immobilizer memory fault", "group": "immobilizer"},
+    {"code": "P1696", "name": "Immobilizer authentication failed", "group": "immobilizer"},
+    {"code": "P1697", "name": "Immobilizer diagnostic tool message fault", "group": "immobilizer"},
+    {"code": "P1699", "name": "Too many immobilizer attempts", "group": "immobilizer"},
+    {"code": "P169A", "name": "Immobilizer control unit authentication failed", "group": "immobilizer"},
     {"code": "P1701", "name": "Throttle sensor fault", "group": "throttlePedalSensor"},
     {"code": "P1703", "name": "Throttle sensor circuit open or shorted", "group": "throttlePedalSensor"},
     {"code": "P1714", "name": "Closed throttle switch fault", "group": "throttlePedalSensor"},
@@ -57,6 +69,11 @@
     {"code": "P1727", "name": "Throttle sensor signal out of range", "group": "throttlePedalSensor"},
     {"code": "P1734", "name": "Vehicle speed sensor supply voltage too low", "group": "vehicleSpeedSensor"},
     {"code": "P1735", "name": "Vehicle speed sensor supply voltage too high", "group": "vehicleSpeedSensor"},
-    {"code": "P1791", "name": "Throttle sensor input circuit fault", "group": "throttlePedalSensor"}
+    {"code": "P1791", "name": "Throttle sensor input circuit fault", "group": "throttlePedalSensor"},
+    {"code": "P1800", "name": "Immobilizer antenna fault", "group": "immobilizer"},
+    {"code": "P1801", "name": "Immobilizer key chip fault", "group": "immobilizer"},
+    {"code": "P1802", "name": "Immobilizer antenna fault", "group": "immobilizer"},
+    {"code": "P1803", "name": "Engine computer signal to immobilizer fault", "group": "immobilizer"},
+    {"code": "P1805", "name": "Immobilizer memory fault", "group": "immobilizer"}
   ]
 }

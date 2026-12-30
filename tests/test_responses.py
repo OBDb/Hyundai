@@ -31,7 +31,9 @@ def test_formatting(test_file):
     """Test signal set formatting for all vehicle models in signalsets/v3/."""
     signalset_path = os.path.join(REPO_ROOT, 'signalsets', 'v3', test_file)
 
-    formatted = format_file(signalset_path)
+    # This file combines the signals of every model, and two models can define
+    # the same bits differently, so overlapping signals are expected here.
+    formatted, _ = format_file(signalset_path, return_overlaps=True)
 
     with open(signalset_path) as f:
         assert f.read() == formatted
